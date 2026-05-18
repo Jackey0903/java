@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600.0" y="38" text-anchor="middle" class="title">系统用户实体属性图</text>
+<path d="M600.0 450.0 L600.0 200.6" class="line"/>
+<ellipse cx="600.0" cy="200.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="600.0" y="196.6" text-anchor="middle" class="key"><tspan x="600.0" dy="0">id(PK)</tspan><tspan x="600.0" dy="16">主键编号</tspan></text>
+<path d="M600.0 450.0 L820.6 240.2" class="line"/>
+<ellipse cx="820.6" cy="240.2" rx="108.0" ry="40.0" class="oval"/>
+<text x="820.6" y="236.2" text-anchor="middle" class="small"><tspan x="820.6" dy="0">username</tspan><tspan x="820.6" dy="16">登录账号</tspan></text>
+<path d="M600.0 450.0 L971.1 346.4" class="line"/>
+<ellipse cx="971.1" cy="346.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="971.1" y="342.4" text-anchor="middle" class="small"><tspan x="971.1" dy="0">password</tspan><tspan x="971.1" dy="16">加密密码</tspan></text>
+<path d="M600.0 450.0 L1003.8 485.5" class="line"/>
+<ellipse cx="1003.8" cy="485.5" rx="108.0" ry="40.0" class="oval"/>
+<text x="1003.8" y="481.5" text-anchor="middle" class="small"><tspan x="1003.8" dy="0">realname</tspan><tspan x="1003.8" dy="16">真实姓名</tspan></text>
+<path d="M600.0 450.0 L908.3 613.3" class="line"/>
+<ellipse cx="908.3" cy="613.3" rx="108.0" ry="40.0" class="oval"/>
+<text x="908.3" y="609.3" text-anchor="middle" class="small"><tspan x="908.3" dy="0">email</tspan><tspan x="908.3" dy="16">邮箱地址</tspan></text>
+<path d="M600.0 450.0 L714.9 689.3" class="line"/>
+<ellipse cx="714.9" cy="689.3" rx="108.0" ry="40.0" class="oval"/>
+<text x="714.9" y="685.3" text-anchor="middle" class="small"><tspan x="714.9" dy="0">phone</tspan><tspan x="714.9" dy="16">联系电话</tspan></text>
+<path d="M600.0 450.0 L485.1 689.3" class="line"/>
+<ellipse cx="485.1" cy="689.3" rx="108.0" ry="40.0" class="oval"/>
+<text x="485.1" y="685.3" text-anchor="middle" class="small"><tspan x="485.1" dy="0">avatar</tspan><tspan x="485.1" dy="16">头像地址</tspan></text>
+<path d="M600.0 450.0 L291.7 613.3" class="line"/>
+<ellipse cx="291.7" cy="613.3" rx="108.0" ry="40.0" class="oval"/>
+<text x="291.7" y="609.3" text-anchor="middle" class="small"><tspan x="291.7" dy="0">role</tspan><tspan x="291.7" dy="16">角色标识</tspan></text>
+<path d="M600.0 450.0 L196.2 485.5" class="line"/>
+<ellipse cx="196.2" cy="485.5" rx="108.0" ry="40.0" class="oval"/>
+<text x="196.2" y="481.5" text-anchor="middle" class="small"><tspan x="196.2" dy="0">status</tspan><tspan x="196.2" dy="16">账号状态</tspan></text>
+<path d="M600.0 450.0 L228.9 346.4" class="line"/>
+<ellipse cx="228.9" cy="346.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="228.9" y="342.4" text-anchor="middle" class="small"><tspan x="228.9" dy="0">create_time</tspan><tspan x="228.9" dy="16">创建时间</tspan></text>
+<path d="M600.0 450.0 L379.4 240.2" class="line"/>
+<ellipse cx="379.4" cy="240.2" rx="108.0" ry="40.0" class="oval"/>
+<text x="379.4" y="236.2" text-anchor="middle" class="small"><tspan x="379.4" dy="0">update_time</tspan><tspan x="379.4" dy="16">更新时间</tspan></text>
+<rect x="490.0" y="415.0" width="220.0" height="70.0" class="box"/>
+<text x="600.0" y="446.0" text-anchor="middle" class="label"><tspan x="600.0" dy="0">sys_user</tspan><tspan x="600.0" dy="16">系统用户</tspan></text>
+</svg>

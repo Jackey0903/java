@@ -1,0 +1,32 @@
+:root {
+  /* Element Plus Morandi Overrides */
+  --el-color-primary: #aeb5d6;
+  /* Morandi Blue */
+  --el-color-success: #b0c4b1;
+  /* Morandi Green */
+  --el-color-warning: #e5d0b1;
+  /* Morandi Orange */
+  --el-color-danger: #d6b8b8;
+  /* Morandi Red/Pink */
+  --el-text-color-primary: #5c5c5c;
+  --el-bg-color-page: #f4f5f9;
+}
+
+body {
+  margin: 0;
+  background-color: var(--el-bg-color-page);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--el-text-color-primary);
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Remove default Vite styles that center everything */
+a {
+  text-decoration: none;
+}

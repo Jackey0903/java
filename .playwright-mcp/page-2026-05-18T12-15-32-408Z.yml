@@ -1,0 +1,11 @@
+- generic [ref=e4]:
+  - heading "校园美食交流平台 - 后台管理" [level=2] [ref=e7]
+  - generic [ref=e9]:
+    - generic [ref=e13]:
+      - img [ref=e16]
+      - textbox "管理员账号" [ref=e18]
+    - generic [ref=e22]:
+      - img [ref=e25]
+      - textbox "密码" [ref=e28]
+    - button "登 录" [ref=e31] [cursor=pointer]:
+      - generic [ref=e32]: 登 录

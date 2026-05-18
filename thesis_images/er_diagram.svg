@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <style>
+    .entity { fill:#fff; stroke:#666; stroke-width:1.2; }
+    .rel { fill:#fff; stroke:#666; stroke-width:1.2; }
+    .line { stroke:#666; stroke-width:1.2; fill:none; }
+    .title { font-family:'Songti SC','STSong','SimSun',serif; font-size:18px; font-weight:700; fill:#333; }
+    .text { font-family:'Songti SC','STSong','SimSun',serif; font-size:14px; fill:#333; }
+    .small { font-family:'Songti SC','STSong','SimSun',serif; font-size:12px; fill:#333; }
+  </style>
+
+  <rect width="1180" height="760" fill="#fff"/>
+  <text x="590" y="42" text-anchor="middle" class="title">数据库 E-R 图</text>
+
+  <rect x="90" y="110" width="110" height="40" class="entity"/>
+  <text x="145" y="136" text-anchor="middle" class="text">用户</text>
+
+  <rect x="455" y="110" width="150" height="40" class="entity"/>
+  <text x="530" y="136" text-anchor="middle" class="text">美食帖子</text>
+
+  <rect x="910" y="110" width="120" height="40" class="entity"/>
+  <text x="970" y="136" text-anchor="middle" class="text">分类字典</text>
+
+  <rect x="150" y="520" width="130" height="40" class="entity"/>
+  <text x="215" y="546" text-anchor="middle" class="text">用户互动</text>
+
+  <rect x="465" y="520" width="130" height="40" class="entity"/>
+  <text x="530" y="546" text-anchor="middle" class="text">帖子评论</text>
+
+  <rect x="900" y="520" width="140" height="40" class="entity"/>
+  <text x="970" y="546" text-anchor="middle" class="text">系统公告</text>
+
+  <polygon points="275,130 320,95 365,130 320,165" class="rel"/>
+  <text x="320" y="136" text-anchor="middle" class="text">发布</text>
+
+  <polygon points="710,130 755,95 800,130 755,165" class="rel"/>
+  <text x="755" y="136" text-anchor="middle" class="text">归属</text>
+
+  <polygon points="485,330 530,295 575,330 530,365" class="rel"/>
+  <text x="530" y="336" text-anchor="middle" class="text">维护</text>
+
+  <polygon points="320,540 365,505 410,540 365,575" class="rel"/>
+  <text x="365" y="546" text-anchor="middle" class="text">互动</text>
+
+  <polygon points="650,540 695,505 740,540 695,575" class="rel"/>
+  <text x="695" y="546" text-anchor="middle" class="text">评论</text>
+
+  <path d="M200 130 L275 130 M365 130 L455 130 M605 130 L710 130 M800 130 L910 130" class="line"/>
+  <path d="M280 540 L320 540 M410 540 L465 540 M595 540 L650 540 M740 540 L900 540" class="line"/>
+
+  <path d="M145 150 L145 330 L485 330" class="line"/>
+  <path d="M530 150 L530 295" class="line"/>
+  <path d="M575 330 L970 330 L970 520" class="line"/>
+
+  <text x="235" y="115" text-anchor="middle" class="small">1 对多</text>
+  <text x="655" y="115" text-anchor="middle" class="small">多 对 1</text>
+  <text x="300" y="522" text-anchor="middle" class="small">1 对多</text>
+  <text x="620" y="522" text-anchor="middle" class="small">1 对多</text>
+</svg>

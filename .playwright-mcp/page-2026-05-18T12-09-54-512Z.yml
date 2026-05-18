@@ -1,0 +1,187 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: 校园美食后台
+    - menubar [ref=e6]:
+      - menuitem "首页数据看板" [ref=e7] [cursor=pointer]:
+        - img [ref=e9]
+        - generic [ref=e11]: 首页数据看板
+      - menuitem "用户管理" [ref=e12] [cursor=pointer]:
+        - img [ref=e14]
+        - generic [ref=e16]: 用户管理
+      - menuitem "美食信息管理" [ref=e17] [cursor=pointer]:
+        - img [ref=e19]
+        - generic [ref=e21]: 美食信息管理
+      - menuitem "分类与公告配置" [ref=e22] [cursor=pointer]:
+        - img [ref=e24]
+        - generic [ref=e26]: 分类与公告配置
+      - menuitem "评论管理" [ref=e27] [cursor=pointer]:
+        - img [ref=e29]
+        - generic [ref=e32]: 评论管理
+  - generic [ref=e33]:
+    - generic [ref=e34]:
+      - navigation "Breadcrumb" [ref=e36]:
+        - generic [ref=e37]:
+          - link "首页" [ref=e38]
+          - text: /
+        - link "评论管理" [ref=e40]
+      - button "管理员" [ref=e43] [cursor=pointer]:
+        - text: 管理员
+        - img [ref=e45]
+    - main [ref=e47]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - textbox "按帖子ID搜索" [ref=e54]
+          - button "查询" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: 查询
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - table [ref=e60]:
+              - rowgroup [ref=e69]:
+                - row "评论ID 关联帖子ID 评论用户ID 评论内容 状态 发布时间 操作" [ref=e70]:
+                  - columnheader "评论ID" [ref=e71]:
+                    - generic [ref=e72]: 评论ID
+                  - columnheader "关联帖子ID" [ref=e73]:
+                    - generic [ref=e74]: 关联帖子ID
+                  - columnheader "评论用户ID" [ref=e75]:
+                    - generic [ref=e76]: 评论用户ID
+                  - columnheader "评论内容" [ref=e77]:
+                    - generic [ref=e78]: 评论内容
+                  - columnheader "状态" [ref=e79]:
+                    - generic [ref=e80]: 状态
+                  - columnheader "发布时间" [ref=e81]:
+                    - generic [ref=e82]: 发布时间
+                  - columnheader "操作" [ref=e83]:
+                    - generic [ref=e84]: 操作
+            - table [ref=e89]:
+              - rowgroup [ref=e98]:
+                - row "7 3 2 这是一条用于演示录屏的评论，界面整体较清晰，筛选功能也比较直观。 正常 2026/3/7 21:56:00 删除" [ref=e99]:
+                  - cell "7" [ref=e100]:
+                    - generic [ref=e101]: "7"
+                  - cell "3" [ref=e102]:
+                    - generic [ref=e103]: "3"
+                  - cell "2" [ref=e104]:
+                    - generic [ref=e105]: "2"
+                  - cell "这是一条用于演示录屏的评论，界面整体较清晰，筛选功能也比较直观。" [ref=e106]:
+                    - generic [ref=e107]: 这是一条用于演示录屏的评论，界面整体较清晰，筛选功能也比较直观。
+                  - cell "正常" [ref=e108]:
+                    - generic [ref=e111]: 正常
+                  - cell "2026/3/7 21:56:00" [ref=e112]:
+                    - generic [ref=e113]: 2026/3/7 21:56:00
+                  - cell "删除" [ref=e114]:
+                    - button "删除" [ref=e116] [cursor=pointer]:
+                      - generic [ref=e117]: 删除
+                - row "6 3 2 这是一条用于演示录屏的评论，界面整体较清晰，筛选功能也比较直观。 正常 2026/3/7 21:54:53 删除" [ref=e118]:
+                  - cell "6" [ref=e119]:
+                    - generic [ref=e120]: "6"
+                  - cell "3" [ref=e121]:
+                    - generic [ref=e122]: "3"
+                  - cell "2" [ref=e123]:
+                    - generic [ref=e124]: "2"
+                  - cell "这是一条用于演示录屏的评论，界面整体较清晰，筛选功能也比较直观。" [ref=e125]:
+                    - generic [ref=e126]: 这是一条用于演示录屏的评论，界面整体较清晰，筛选功能也比较直观。
+                  - cell "正常" [ref=e127]:
+                    - generic [ref=e130]: 正常
+                  - cell "2026/3/7 21:54:53" [ref=e131]:
+                    - generic [ref=e132]: 2026/3/7 21:54:53
+                  - cell "删除" [ref=e133]:
+                    - button "删除" [ref=e135] [cursor=pointer]:
+                      - generic [ref=e136]: 删除
+                - row "5 3 2 界面清晰，分类筛选也比较方便，适合作为日常点餐参考。 正常 2026/3/6 14:52:03 删除" [ref=e137]:
+                  - cell "5" [ref=e138]:
+                    - generic [ref=e139]: "5"
+                  - cell "3" [ref=e140]:
+                    - generic [ref=e141]: "3"
+                  - cell "2" [ref=e142]:
+                    - generic [ref=e143]: "2"
+                  - cell "界面清晰，分类筛选也比较方便，适合作为日常点餐参考。" [ref=e144]:
+                    - generic [ref=e145]: 界面清晰，分类筛选也比较方便，适合作为日常点餐参考。
+                  - cell "正常" [ref=e146]:
+                    - generic [ref=e149]: 正常
+                  - cell "2026/3/6 14:52:03" [ref=e150]:
+                    - generic [ref=e151]: 2026/3/6 14:52:03
+                  - cell "删除" [ref=e152]:
+                    - button "删除" [ref=e154] [cursor=pointer]:
+                      - generic [ref=e155]: 删除
+                - row "1 1 2 我昨天也去吃了，确实比上周稳定很多。 正常 2026/3/6 14:26:13 删除" [ref=e156]:
+                  - cell "1" [ref=e157]:
+                    - generic [ref=e158]: "1"
+                  - cell "1" [ref=e159]:
+                    - generic [ref=e160]: "1"
+                  - cell "2" [ref=e161]:
+                    - generic [ref=e162]: "2"
+                  - cell "我昨天也去吃了，确实比上周稳定很多。" [ref=e163]:
+                    - generic [ref=e164]: 我昨天也去吃了，确实比上周稳定很多。
+                  - cell "正常" [ref=e165]:
+                    - generic [ref=e168]: 正常
+                  - cell "2026/3/6 14:26:13" [ref=e169]:
+                    - generic [ref=e170]: 2026/3/6 14:26:13
+                  - cell "删除" [ref=e171]:
+                    - button "删除" [ref=e173] [cursor=pointer]:
+                      - generic [ref=e174]: 删除
+                - row "2 1 3 辣度可以让阿姨单独调，重口味同学也能满足。 正常 2026/3/6 14:26:13 删除" [ref=e175]:
+                  - cell "2" [ref=e176]:
+                    - generic [ref=e177]: "2"
+                  - cell "1" [ref=e178]:
+                    - generic [ref=e179]: "1"
+                  - cell "3" [ref=e180]:
+                    - generic [ref=e181]: "3"
+                  - cell "辣度可以让阿姨单独调，重口味同学也能满足。" [ref=e182]:
+                    - generic [ref=e183]: 辣度可以让阿姨单独调，重口味同学也能满足。
+                  - cell "正常" [ref=e184]:
+                    - generic [ref=e187]: 正常
+                  - cell "2026/3/6 14:26:13" [ref=e188]:
+                    - generic [ref=e189]: 2026/3/6 14:26:13
+                  - cell "删除" [ref=e190]:
+                    - button "删除" [ref=e192] [cursor=pointer]:
+                      - generic [ref=e193]: 删除
+                - row "3 2 4 这个窗口中午排队不算太久，性价比挺高。 正常 2026/3/6 14:26:13 删除" [ref=e194]:
+                  - cell "3" [ref=e195]:
+                    - generic [ref=e196]: "3"
+                  - cell "2" [ref=e197]:
+                    - generic [ref=e198]: "2"
+                  - cell "4" [ref=e199]:
+                    - generic [ref=e200]: "4"
+                  - cell "这个窗口中午排队不算太久，性价比挺高。" [ref=e201]:
+                    - generic [ref=e202]: 这个窗口中午排队不算太久，性价比挺高。
+                  - cell "正常" [ref=e203]:
+                    - generic [ref=e206]: 正常
+                  - cell "2026/3/6 14:26:13" [ref=e207]:
+                    - generic [ref=e208]: 2026/3/6 14:26:13
+                  - cell "删除" [ref=e209]:
+                    - button "删除" [ref=e211] [cursor=pointer]:
+                      - generic [ref=e212]: 删除
+                - row "4 3 5 水果挺新鲜，晚上买的人很多。 正常 2026/3/6 14:26:13 删除" [ref=e213]:
+                  - cell "4" [ref=e214]:
+                    - generic [ref=e215]: "4"
+                  - cell "3" [ref=e216]:
+                    - generic [ref=e217]: "3"
+                  - cell "5" [ref=e218]:
+                    - generic [ref=e219]: "5"
+                  - cell "水果挺新鲜，晚上买的人很多。" [ref=e220]:
+                    - generic [ref=e221]: 水果挺新鲜，晚上买的人很多。
+                  - cell "正常" [ref=e222]:
+                    - generic [ref=e225]: 正常
+                  - cell "2026/3/6 14:26:13" [ref=e226]:
+                    - generic [ref=e227]: 2026/3/6 14:26:13
+                  - cell "删除" [ref=e228]:
+                    - button "删除" [ref=e230] [cursor=pointer]:
+                      - generic [ref=e231]: 删除
+          - img [ref=e235]
+        - generic [ref=e238]:
+          - generic [ref=e239]: Total 0
+          - generic [ref=e242] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e244]
+              - generic [ref=e245]: 10/page
+            - img [ref=e248]
+          - button "Go to previous page" [disabled] [ref=e250]:
+            - generic:
+              - img
+          - list [ref=e251]:
+            - listitem "page 1" [ref=e252]: "1"
+          - button "Go to next page" [disabled] [ref=e253]:
+            - generic:
+              - img
+          - generic [ref=e254]:
+            - generic [ref=e255]: Go to
+            - spinbutton "Page" [ref=e258]: "1"

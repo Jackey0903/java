@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600.0" y="38" text-anchor="middle" class="title">系统公告实体属性图</text>
+<path d="M600.0 450.0 L600.0 200.6" class="line"/>
+<ellipse cx="600.0" cy="200.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="600.0" y="196.6" text-anchor="middle" class="key"><tspan x="600.0" dy="0">id(PK)</tspan><tspan x="600.0" dy="16">公告主键</tspan></text>
+<path d="M600.0 450.0 L862.3 258.9" class="line"/>
+<ellipse cx="862.3" cy="258.9" rx="108.0" ry="40.0" class="oval"/>
+<text x="862.3" y="254.9" text-anchor="middle" class="small"><tspan x="862.3" dy="0">title</tspan><tspan x="862.3" dy="16">公告标题</tspan></text>
+<path d="M600.0 450.0 L1001.8 406.7" class="line"/>
+<ellipse cx="1001.8" cy="406.7" rx="108.0" ry="40.0" class="oval"/>
+<text x="1001.8" y="402.7" text-anchor="middle" class="small"><tspan x="1001.8" dy="0">content</tspan><tspan x="1001.8" dy="16">公告内容</tspan></text>
+<path d="M600.0 450.0 L953.3 574.7" class="line"/>
+<ellipse cx="953.3" cy="574.7" rx="108.0" ry="40.0" class="oval"/>
+<text x="953.3" y="570.7" text-anchor="middle" class="small"><tspan x="953.3" dy="0">type</tspan><tspan x="953.3" dy="16">公告类型</tspan></text>
+<path d="M600.0 450.0 L739.5 684.4" class="line"/>
+<ellipse cx="739.5" cy="684.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="739.5" y="680.4" text-anchor="middle" class="small"><tspan x="739.5" dy="0">image</tspan><tspan x="739.5" dy="16">封面地址</tspan></text>
+<path d="M600.0 450.0 L460.5 684.4" class="line"/>
+<ellipse cx="460.5" cy="684.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="460.5" y="680.4" text-anchor="middle" class="small"><tspan x="460.5" dy="0">status</tspan><tspan x="460.5" dy="16">显示状态</tspan></text>
+<path d="M600.0 450.0 L246.7 574.7" class="line"/>
+<ellipse cx="246.7" cy="574.7" rx="108.0" ry="40.0" class="oval"/>
+<text x="246.7" y="570.7" text-anchor="middle" class="small"><tspan x="246.7" dy="0">sort</tspan><tspan x="246.7" dy="16">排序值</tspan></text>
+<path d="M600.0 450.0 L198.2 406.7" class="line"/>
+<ellipse cx="198.2" cy="406.7" rx="108.0" ry="40.0" class="oval"/>
+<text x="198.2" y="402.7" text-anchor="middle" class="small"><tspan x="198.2" dy="0">create_time</tspan><tspan x="198.2" dy="16">创建时间</tspan></text>
+<path d="M600.0 450.0 L337.7 258.9" class="line"/>
+<ellipse cx="337.7" cy="258.9" rx="108.0" ry="40.0" class="oval"/>
+<text x="337.7" y="254.9" text-anchor="middle" class="small"><tspan x="337.7" dy="0">update_time</tspan><tspan x="337.7" dy="16">更新时间</tspan></text>
+<rect x="490.0" y="415.0" width="220.0" height="70.0" class="box"/>
+<text x="600.0" y="446.0" text-anchor="middle" class="label"><tspan x="600.0" dy="0">sys_notice</tspan><tspan x="600.0" dy="16">系统公告</tspan></text>
+</svg>

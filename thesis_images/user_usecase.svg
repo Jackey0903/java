@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="700" viewBox="0 0 920 700">
+  <style>
+    .oval { fill: #fff; stroke: #666; stroke-width: 1.2; }
+    .line { stroke: #666; stroke-width: 1.2; fill: none; }
+    .title { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 18px; font-weight: 700; fill: #333; }
+    .text { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 14px; fill: #333; }
+    .label { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 15px; fill: #333; }
+  </style>
+  <rect width="920" height="700" fill="#fff"/>
+  <text x="460" y="42" text-anchor="middle" class="title">用户用例图</text>
+  <circle cx="180" cy="300" r="16" class="line"/>
+  <path d="M180 316 L180 365 M153 335 L207 335 M180 365 L160 402 M180 365 L200 402" class="line"/>
+  <text x="180" y="435" text-anchor="middle" class="label">普通用户</text>
+  <ellipse cx="525" cy="110" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="165" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="220" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="275" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="330" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="385" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="440" rx="108" ry="24" class="oval"/>
+  <ellipse cx="525" cy="495" rx="108" ry="24" class="oval"/>
+  <text x="525" y="115" text-anchor="middle" class="text">注册/登录</text>
+  <text x="525" y="170" text-anchor="middle" class="text">浏览首页信息</text>
+  <text x="525" y="225" text-anchor="middle" class="text">检索与筛选帖子</text>
+  <text x="525" y="280" text-anchor="middle" class="text">查看帖子详情</text>
+  <text x="525" y="335" text-anchor="middle" class="text">发布美食帖子</text>
+  <text x="525" y="390" text-anchor="middle" class="text">点赞/收藏/评论</text>
+  <text x="525" y="445" text-anchor="middle" class="text">查看个人中心</text>
+  <text x="525" y="500" text-anchor="middle" class="text">修改个人资料</text>
+  <path d="M197 280 L417 110 M197 290 L417 165 M197 300 L417 220 M197 312 L417 275 M197 326 L417 330 M197 340 L417 390 M197 355 L417 440 M197 370 L417 495" class="line"/>
+</svg>

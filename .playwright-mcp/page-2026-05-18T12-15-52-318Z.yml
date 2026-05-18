@@ -1,0 +1,96 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e33]:
+    - complementary [ref=e34]:
+      - generic [ref=e35]: 校园美食后台
+      - menubar [ref=e36]:
+        - menuitem "首页数据看板" [ref=e37] [cursor=pointer]:
+          - img [ref=e39]
+          - generic [ref=e41]: 首页数据看板
+        - menuitem "用户管理" [ref=e42] [cursor=pointer]:
+          - img [ref=e44]
+          - generic [ref=e46]: 用户管理
+        - menuitem "美食信息管理" [ref=e47] [cursor=pointer]:
+          - img [ref=e49]
+          - generic [ref=e51]: 美食信息管理
+        - menuitem "分类与公告配置" [ref=e52] [cursor=pointer]:
+          - img [ref=e54]
+          - generic [ref=e56]: 分类与公告配置
+        - menuitem "评论管理" [ref=e57] [cursor=pointer]:
+          - img [ref=e59]
+          - generic [ref=e62]: 评论管理
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - navigation "Breadcrumb" [ref=e66]:
+          - generic [ref=e67]:
+            - link "首页" [ref=e68]
+            - text: /
+          - link "控制台大盘" [ref=e70]
+        - button "管理员" [ref=e73] [cursor=pointer]:
+          - text: 管理员
+          - img [ref=e75]
+      - main [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e82]:
+              - generic [ref=e83]: 总用户数
+              - generic [ref=e84]: "10"
+            - generic [ref=e87]:
+              - generic [ref=e88]: 美食帖子总数
+              - generic [ref=e89]: "4"
+            - generic [ref=e92]:
+              - generic [ref=e93]: 待审核帖子
+              - generic [ref=e94]: "0"
+          - generic [ref=e96]:
+            - generic [ref=e98]:
+              - generic [ref=e100]: 快速看板说明
+              - generic [ref=e101]:
+                - paragraph [ref=e102]: 欢迎来到校园美食交流后台管理系统。在这里您可以进行：
+                - list [ref=e103]:
+                  - listitem [ref=e104]: 用户账号管理，封禁违规账号
+                  - listitem [ref=e105]: 美食帖子内容的审核以及上下架管理
+                  - listitem [ref=e106]: 全局美食分类参数配置与主页轮播公告管理
+            - generic [ref=e108]:
+              - generic [ref=e110]: 热门美食排行 (Top 10)
+              - generic [ref=e113]:
+                - table [ref=e115]:
+                  - rowgroup [ref=e120]:
+                    - row "美食名称 浏览量 点赞数" [ref=e121]:
+                      - columnheader "美食名称" [ref=e122]:
+                        - generic [ref=e123]: 美食名称
+                      - columnheader "浏览量" [ref=e124]:
+                        - generic [ref=e125]: 浏览量
+                      - columnheader "点赞数" [ref=e126]:
+                        - generic [ref=e127]: 点赞数
+                - table [ref=e132]:
+                  - rowgroup [ref=e137]:
+                    - row "二餐麻辣香锅测评 126 23" [ref=e138]:
+                      - cell "二餐麻辣香锅测评" [ref=e139]:
+                        - generic [ref=e140]: 二餐麻辣香锅测评
+                      - cell "126" [ref=e141]:
+                        - generic [ref=e142]: "126"
+                      - cell "23" [ref=e143]:
+                        - generic [ref=e144]: "23"
+                    - row "一餐番茄牛腩盖饭体验 95 16" [ref=e145]:
+                      - cell "一餐番茄牛腩盖饭体验" [ref=e146]:
+                        - generic [ref=e147]: 一餐番茄牛腩盖饭体验
+                      - cell "95" [ref=e148]:
+                        - generic [ref=e149]: "95"
+                      - cell "16" [ref=e150]:
+                        - generic [ref=e151]: "16"
+                    - row "校外水果捞甜品打卡 95 12" [ref=e152]:
+                      - cell "校外水果捞甜品打卡" [ref=e153]:
+                        - generic [ref=e154]: 校外水果捞甜品打卡
+                      - cell "95" [ref=e155]:
+                        - generic [ref=e156]: "95"
+                      - cell "12" [ref=e157]:
+                        - generic [ref=e158]: "12"
+                    - row "录屏演示示例帖子 6 0" [ref=e159]:
+                      - cell "录屏演示示例帖子" [ref=e160]:
+                        - generic [ref=e161]: 录屏演示示例帖子
+                      - cell "6" [ref=e162]:
+                        - generic [ref=e163]: "6"
+                      - cell "0" [ref=e164]:
+                        - generic [ref=e165]: "0"
+  - alert [ref=e167]:
+    - img [ref=e169]
+    - paragraph [ref=e171]: 登录成功

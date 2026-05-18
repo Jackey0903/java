@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#14b8a6"/>
+  <circle cx="480" cy="320" r="170" fill="#ecfeff"/>
+  <circle cx="420" cy="270" r="42" fill="#f43f5e"/>
+  <circle cx="508" cy="258" r="34" fill="#f59e0b"/>
+  <circle cx="554" cy="336" r="38" fill="#eab308"/>
+  <circle cx="392" cy="336" r="30" fill="#22c55e"/>
+  <circle cx="486" cy="350" r="28" fill="#fb7185"/>
+  <text x="88" y="96" fill="#f0fdfa" font-size="42" font-family="Arial, Helvetica, sans-serif" font-weight="700">FRUIT DESSERT</text>
+</svg>

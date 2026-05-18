@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600.0" y="38" text-anchor="middle" class="title">评论实体属性图</text>
+<path d="M600.0 450.0 L600.0 200.6" class="line"/>
+<ellipse cx="600.0" cy="200.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="600.0" y="196.6" text-anchor="middle" class="key"><tspan x="600.0" dy="0">id(PK)</tspan><tspan x="600.0" dy="16">评论主键</tspan></text>
+<path d="M600.0 450.0 L888.5 273.6" class="line"/>
+<ellipse cx="888.5" cy="273.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="888.5" y="269.6" text-anchor="middle" class="small"><tspan x="888.5" dy="0">post_id(FK)</tspan><tspan x="888.5" dy="16">所属帖子</tspan></text>
+<path d="M600.0 450.0 L1008.0 450.0" class="line"/>
+<ellipse cx="1008.0" cy="450.0" rx="108.0" ry="40.0" class="oval"/>
+<text x="1008.0" y="446.0" text-anchor="middle" class="small"><tspan x="1008.0" dy="0">user_id(FK)</tspan><tspan x="1008.0" dy="16">评论用户</tspan></text>
+<path d="M600.0 450.0 L888.5 626.4" class="line"/>
+<ellipse cx="888.5" cy="626.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="888.5" y="622.4" text-anchor="middle" class="small"><tspan x="888.5" dy="0">content</tspan><tspan x="888.5" dy="16">评论内容</tspan></text>
+<path d="M600.0 450.0 L600.0 699.4" class="line"/>
+<ellipse cx="600.0" cy="699.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="600.0" y="695.4" text-anchor="middle" class="small"><tspan x="600.0" dy="0">parent_id</tspan><tspan x="600.0" dy="16">父评论编号</tspan></text>
+<path d="M600.0 450.0 L311.5 626.4" class="line"/>
+<ellipse cx="311.5" cy="626.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="311.5" y="622.4" text-anchor="middle" class="small"><tspan x="311.5" dy="0">reply_to_user_id</tspan><tspan x="311.5" dy="16">回复对象</tspan></text>
+<path d="M600.0 450.0 L192.0 450.0" class="line"/>
+<ellipse cx="192.0" cy="450.0" rx="108.0" ry="40.0" class="oval"/>
+<text x="192.0" y="446.0" text-anchor="middle" class="small"><tspan x="192.0" dy="0">status</tspan><tspan x="192.0" dy="16">评论状态</tspan></text>
+<path d="M600.0 450.0 L311.5 273.6" class="line"/>
+<ellipse cx="311.5" cy="273.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="311.5" y="269.6" text-anchor="middle" class="small"><tspan x="311.5" dy="0">create_time</tspan><tspan x="311.5" dy="16">评论时间</tspan></text>
+<rect x="490.0" y="415.0" width="220.0" height="70.0" class="box"/>
+<text x="600.0" y="446.0" text-anchor="middle" class="label"><tspan x="600.0" dy="0">post_comment</tspan><tspan x="600.0" dy="16">帖子评论</tspan></text>
+</svg>

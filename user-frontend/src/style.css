@@ -1,0 +1,47 @@
+:root {
+  /* Morandi Color Palette Overrides for Vant */
+  --van-primary-color: #aeb5d6;
+  /* Morandi Blue-Purple */
+  --van-success-color: #b0c4b1;
+  /* Morandi Green */
+  --van-danger-color: #d6b8b8;
+  /* Morandi Red/Pink */
+  --van-warning-color: #e5d0b1;
+  /* Morandi Yellow/Orange */
+  --van-text-color: #5c5c5c;
+  --van-background-2: #f4f5f9;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f5f9;
+  /* Soft Morandi light background */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #5c5c5c;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  padding-bottom: 60px;
+  /* Space for bottom tabbar */
+}
+
+/* Beautify scrollbar for desktop */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

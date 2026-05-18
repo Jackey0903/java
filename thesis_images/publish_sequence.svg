@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760">
+  <style>
+    .box { fill: #fff; stroke: #666; stroke-width: 1.2; }
+    .line { stroke: #666; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #666; stroke-width: 1.1; fill: none; stroke-dasharray: 5 4; }
+    .title { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 18px; font-weight: 700; fill: #333; }
+    .text { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 13px; fill: #333; }
+    .label { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 15px; fill: #333; }
+  </style>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#666"/></marker></defs>
+  <rect width="1160" height="760" fill="#fff"/>
+  <text x="580" y="42" text-anchor="middle" class="title">用户发帖业务时序图</text>
+  <rect x="70" y="72" width="110" height="34" class="box"/><text x="125" y="94" text-anchor="middle" class="label">普通用户</text>
+  <rect x="270" y="72" width="120" height="34" class="box"/><text x="330" y="94" text-anchor="middle" class="label">发布页面</text>
+  <rect x="480" y="72" width="130" height="34" class="box"/><text x="545" y="94" text-anchor="middle" class="label">控制器</text>
+  <rect x="705" y="72" width="120" height="34" class="box"/><text x="765" y="94" text-anchor="middle" class="label">业务层</text>
+  <rect x="930" y="72" width="130" height="34" class="box"/><text x="995" y="94" text-anchor="middle" class="label">数据库</text>
+  <path d="M125 106 L125 700 M330 106 L330 700 M545 106 L545 700 M765 106 L765 700 M995 106 L995 700" class="dash"/>
+  <path d="M125 150 L330 150" class="line" marker-end="url(#a)"/><text x="228" y="142" text-anchor="middle" class="text">1. 填写帖子信息</text>
+  <path d="M330 220 L545 220" class="line" marker-end="url(#a)"/><text x="438" y="212" text-anchor="middle" class="text">2. 提交创建请求</text>
+  <path d="M545 290 L765 290" class="line" marker-end="url(#a)"/><text x="655" y="282" text-anchor="middle" class="text">3. 校验参数并组装对象</text>
+  <path d="M765 360 L995 360" class="line" marker-end="url(#a)"/><text x="880" y="352" text-anchor="middle" class="text">4. 写入帖子数据</text>
+  <path d="M995 430 L765 430" class="line" marker-end="url(#a)"/><text x="880" y="422" text-anchor="middle" class="text">5. 返回执行结果</text>
+  <path d="M765 500 L545 500" class="line" marker-end="url(#a)"/><text x="655" y="492" text-anchor="middle" class="text">6. 返回 success</text>
+  <path d="M545 570 L330 570" class="line" marker-end="url(#a)"/><text x="438" y="562" text-anchor="middle" class="text">7. 响应成功提示</text>
+  <path d="M330 640 L125 640" class="line" marker-end="url(#a)"/><text x="228" y="632" text-anchor="middle" class="text">8. 提示发布成功并跳转</text>
+</svg>

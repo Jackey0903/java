@@ -1,0 +1,47 @@
+- generic [ref=e174]:
+  - generic [ref=e176]:
+    - generic [ref=e177] [cursor=pointer]:
+      - generic [ref=e178]: 
+      - generic [ref=e179]: 返回
+    - generic [ref=e180]: 美食详情
+  - generic [ref=e181]:
+    - img [ref=e186]
+    - generic [ref=e187]:
+      - heading "录屏演示示例帖子" [level=2] [ref=e188]
+      - generic [ref=e189]:
+        - generic [ref=e190]: ¥16.8
+        - radiogroup [ref=e191]:
+          - radio "" [checked] [ref=e192]:
+            - generic [ref=e193]: 
+          - radio "" [checked] [ref=e194]:
+            - generic [ref=e195]: 
+          - radio "" [checked] [ref=e196]:
+            - generic [ref=e197]: 
+          - radio "" [checked] [ref=e198]:
+            - generic [ref=e199]: 
+          - radio " " [checked] [ref=e200]:
+            - generic [ref=e201]: 
+            - generic: 
+      - generic [ref=e202]:
+        - generic [ref=e203]: 
+        - text: 第一餐厅二楼靠窗位置
+      - separator [ref=e204]
+      - generic [ref=e205]: 这是用于项目最终交付演示的示例帖子内容，包含标题、内容、价格、评分和位置等字段。
+    - generic [ref=e206]:
+      - heading "评论区 (0)" [level=3] [ref=e207]
+      - generic [ref=e208]: 暂无评论，快来抢沙发吧~
+  - generic [ref=e209]:
+    - button " 评论" [active] [ref=e210] [cursor=pointer]:
+      - generic [ref=e211]: 
+      - text: 评论
+    - button " 点赞" [ref=e212] [cursor=pointer]:
+      - generic [ref=e213]: 
+      - text: 点赞
+    - button " 收藏" [ref=e214] [cursor=pointer]:
+      - generic [ref=e215]: 
+      - text: 收藏
+  - button [ref=e216]
+  - dialog [ref=e217]:
+    - textbox "写下你的评论..." [ref=e221]
+    - button "发送评论" [ref=e222] [cursor=pointer]:
+      - generic [ref=e224]: 发送评论

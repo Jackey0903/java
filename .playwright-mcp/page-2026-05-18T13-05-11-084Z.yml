@@ -1,0 +1,108 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: 校园美食前台
+    - generic [ref=e6]:
+      - generic [ref=e7] [cursor=pointer]:
+        - generic [ref=e8]: 
+        - generic [ref=e9]: 首页发现
+      - generic [ref=e10] [cursor=pointer]:
+        - generic [ref=e11]: 
+        - generic [ref=e12]: 发布美食
+      - generic [ref=e13] [cursor=pointer]:
+        - generic [ref=e14]: 
+        - generic [ref=e15]: 个人中心
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]: 校园美食交流平台
+      - generic [ref=e19]:
+        - generic [ref=e20]: 同学，欢迎回来！
+        - img [ref=e22] [cursor=pointer]
+    - generic [ref=e24]:
+      - generic [ref=e27]:
+        - generic [ref=e29]: 
+        - searchbox "搜食堂、菜系、具体美食..." [ref=e32]
+      - generic [ref=e38]: 
+      - generic [ref=e40]:
+        - button "全部食堂" [ref=e41] [cursor=pointer]:
+          - generic [ref=e43]: 全部食堂
+        - button "全部菜系" [ref=e44] [cursor=pointer]:
+          - generic [ref=e46]: 全部菜系
+        - button "口味不限" [ref=e47] [cursor=pointer]:
+          - generic [ref=e49]: 口味不限
+        - button "最新发布" [ref=e50] [cursor=pointer]:
+          - generic [ref=e52]: 最新发布
+      - feed [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e59] [cursor=pointer]:
+            - generic [ref=e60]:
+              - img [ref=e63]
+              - generic [ref=e64]:
+                - generic [ref=e65]:
+                  - generic [ref=e66]: 录屏演示示例帖子
+                  - generic [ref=e67]: 第一餐厅二楼靠窗位置
+                - generic [ref=e70]: ¥16.8
+            - generic [ref=e72]:
+              - generic [ref=e73]:
+                - generic [ref=e74]: 
+                - text: "7"
+              - generic [ref=e75]:
+                - generic [ref=e76]: 
+                - text: "0"
+              - generic [ref=e77]:
+                - generic [ref=e78]: 
+                - text: "0"
+          - generic [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]:
+              - generic [ref=e85]: 
+              - generic [ref=e86]:
+                - generic [ref=e87]:
+                  - generic [ref=e88]: 校外水果捞甜品打卡
+                  - generic [ref=e89]: 校外商业街南门口
+                - generic [ref=e92]: ¥13
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - generic [ref=e96]: 
+                - text: "95"
+              - generic [ref=e97]:
+                - generic [ref=e98]: 
+                - text: "12"
+              - generic [ref=e99]:
+                - generic [ref=e100]: 
+                - text: "4"
+          - generic [ref=e102] [cursor=pointer]:
+            - generic [ref=e103]:
+              - generic [ref=e107]: 
+              - generic [ref=e108]:
+                - generic [ref=e109]:
+                  - generic [ref=e110]: 一餐番茄牛腩盖饭体验
+                  - generic [ref=e111]: 第一餐厅一楼快餐区
+                - generic [ref=e114]: ¥15
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - generic [ref=e118]: 
+                - text: "95"
+              - generic [ref=e119]:
+                - generic [ref=e120]: 
+                - text: "16"
+              - generic [ref=e121]:
+                - generic [ref=e122]: 
+                - text: "1"
+          - generic [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]:
+              - generic [ref=e129]: 
+              - generic [ref=e130]:
+                - generic [ref=e131]:
+                  - generic [ref=e132]: 二餐麻辣香锅测评
+                  - generic [ref=e133]: 第二餐厅二楼8号档口
+                - generic [ref=e136]: ¥18.5
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: 
+                - text: "126"
+              - generic [ref=e141]:
+                - generic [ref=e142]: 
+                - text: "23"
+              - generic [ref=e143]:
+                - generic [ref=e144]: 
+                - text: "2"
+        - generic [ref=e145]: 没有更多了

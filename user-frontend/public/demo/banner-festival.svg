@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg2)"/>
+  <path d="M0 320 C200 260, 320 360, 520 300 S900 220, 1200 320 L1200 400 L0 400 Z" fill="#ffffff" fill-opacity="0.12"/>
+  <text x="110" y="150" fill="#fff7ed" font-size="40" font-family="Arial, Helvetica, sans-serif" font-weight="700">WEEKEND FOOD FESTIVAL</text>
+  <text x="110" y="210" fill="#ffedd5" font-size="22" font-family="Arial, Helvetica, sans-serif">Popular stalls, dessert specials and student offers</text>
+  <g transform="translate(820 88)">
+    <rect x="0" y="0" width="220" height="220" rx="110" fill="#ffffff" fill-opacity="0.14"/>
+    <circle cx="110" cy="110" r="70" fill="#fff7ed" fill-opacity="0.85"/>
+    <circle cx="92" cy="90" r="18" fill="#f97316"/>
+    <circle cx="132" cy="118" r="22" fill="#f59e0b"/>
+    <circle cx="84" cy="132" r="16" fill="#ef4444"/>
+    <circle cx="142" cy="82" r="14" fill="#22c55e"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+- generic [ref=e3]:
+  - generic [ref=e4]: 校园美食交流平台
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: 用户名
+        - textbox "用户名" [ref=e11]
+      - generic [ref=e12]:
+        - generic [ref=e13]: 密码
+        - textbox "密码" [ref=e16]
+    - button "登录" [ref=e18] [cursor=pointer]:
+      - generic [ref=e20]: 登录
+    - generic [ref=e21]: 去注册忘记密码？

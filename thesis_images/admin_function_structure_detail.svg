@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1440" height="980" fill="#fff"/>
+<text x="720.0" y="38" text-anchor="middle" class="title">后台管理员端详细功能结构图</text>
+<rect x="630.0" y="72.0" width="180.0" height="44.0" class="box"/>
+<text x="720.0" y="98.0" text-anchor="middle" class="label"><tspan x="720.0" dy="0">后台管理员端</tspan></text>
+<path d="M720.0 116.0 L720.0 150.0" class="line"/>
+<path d="M215.0 150.0 L1225.0 150.0" class="line"/>
+<path d="M215.0 150.0 L215.0 190.0" class="line"/>
+<rect x="130.0" y="190.0" width="170.0" height="44.0" class="box"/>
+<text x="215.0" y="216.0" text-anchor="middle" class="label"><tspan x="215.0" dy="0">权限认证</tspan></text>
+<path d="M215.0 234.0 L215.0 306.0" class="line"/>
+<path d="M215.0 306.0 L215.0 330.0" class="line"/>
+<rect x="145.0" y="330.0" width="140.0" height="36.0" class="box"/>
+<text x="215.0" y="352.0" text-anchor="middle" class="small"><tspan x="215.0" dy="0">管理员登录</tspan></text>
+<path d="M215.0 306.0 L215.0 404.0" class="line"/>
+<rect x="145.0" y="404.0" width="140.0" height="36.0" class="box"/>
+<text x="215.0" y="426.0" text-anchor="middle" class="small"><tspan x="215.0" dy="0">令牌校验</tspan></text>
+<path d="M215.0 306.0 L215.0 478.0" class="line"/>
+<rect x="145.0" y="478.0" width="140.0" height="36.0" class="box"/>
+<text x="215.0" y="500.0" text-anchor="middle" class="small"><tspan x="215.0" dy="0">角色鉴权</tspan></text>
+<path d="M417.0 150.0 L417.0 190.0" class="line"/>
+<rect x="332.0" y="190.0" width="170.0" height="44.0" class="box"/>
+<text x="417.0" y="216.0" text-anchor="middle" class="label"><tspan x="417.0" dy="0">数据总览</tspan></text>
+<path d="M417.0 234.0 L417.0 306.0" class="line"/>
+<path d="M417.0 306.0 L417.0 330.0" class="line"/>
+<rect x="347.0" y="330.0" width="140.0" height="36.0" class="box"/>
+<text x="417.0" y="352.0" text-anchor="middle" class="small"><tspan x="417.0" dy="0">用户总量</tspan></text>
+<path d="M417.0 306.0 L417.0 404.0" class="line"/>
+<rect x="347.0" y="404.0" width="140.0" height="36.0" class="box"/>
+<text x="417.0" y="426.0" text-anchor="middle" class="small"><tspan x="417.0" dy="0">帖子总量</tspan></text>
+<path d="M417.0 306.0 L417.0 478.0" class="line"/>
+<rect x="347.0" y="478.0" width="140.0" height="36.0" class="box"/>
+<text x="417.0" y="500.0" text-anchor="middle" class="small"><tspan x="417.0" dy="0">待审核统计</tspan></text>
+<path d="M417.0 306.0 L417.0 552.0" class="line"/>
+<rect x="347.0" y="552.0" width="140.0" height="36.0" class="box"/>
+<text x="417.0" y="574.0" text-anchor="middle" class="small"><tspan x="417.0" dy="0">热门帖子排行</tspan></text>
+<path d="M619.0 150.0 L619.0 190.0" class="line"/>
+<rect x="534.0" y="190.0" width="170.0" height="44.0" class="box"/>
+<text x="619.0" y="216.0" text-anchor="middle" class="label"><tspan x="619.0" dy="0">用户管理</tspan></text>
+<path d="M619.0 234.0 L619.0 306.0" class="line"/>
+<path d="M619.0 306.0 L619.0 330.0" class="line"/>
+<rect x="549.0" y="330.0" width="140.0" height="36.0" class="box"/>
+<text x="619.0" y="352.0" text-anchor="middle" class="small"><tspan x="619.0" dy="0">分页查询</tspan></text>
+<path d="M619.0 306.0 L619.0 404.0" class="line"/>
+<rect x="549.0" y="404.0" width="140.0" height="36.0" class="box"/>
+<text x="619.0" y="426.0" text-anchor="middle" class="small"><tspan x="619.0" dy="0">关键字检索</tspan></text>
+<path d="M619.0 306.0 L619.0 478.0" class="line"/>
+<rect x="549.0" y="478.0" width="140.0" height="36.0" class="box"/>
+<text x="619.0" y="500.0" text-anchor="middle" class="small"><tspan x="619.0" dy="0">账号禁用/恢复</tspan></text>
+<path d="M821.0 150.0 L821.0 190.0" class="line"/>
+<rect x="736.0" y="190.0" width="170.0" height="44.0" class="box"/>
+<text x="821.0" y="216.0" text-anchor="middle" class="label"><tspan x="821.0" dy="0">内容监管</tspan></text>
+<path d="M821.0 234.0 L821.0 306.0" class="line"/>
+<path d="M821.0 306.0 L821.0 330.0" class="line"/>
+<rect x="751.0" y="330.0" width="140.0" height="36.0" class="box"/>
+<text x="821.0" y="352.0" text-anchor="middle" class="small"><tspan x="821.0" dy="0">帖子审核</tspan></text>
+<path d="M821.0 306.0 L821.0 404.0" class="line"/>
+<rect x="751.0" y="404.0" width="140.0" height="36.0" class="box"/>
+<text x="821.0" y="426.0" text-anchor="middle" class="small"><tspan x="821.0" dy="0">违规下架</tspan></text>
+<path d="M821.0 306.0 L821.0 478.0" class="line"/>
+<rect x="751.0" y="478.0" width="140.0" height="36.0" class="box"/>
+<text x="821.0" y="500.0" text-anchor="middle" class="small"><tspan x="821.0" dy="0">评论删除</tspan></text>
+<path d="M1023.0 150.0 L1023.0 190.0" class="line"/>
+<rect x="938.0" y="190.0" width="170.0" height="44.0" class="box"/>
+<text x="1023.0" y="216.0" text-anchor="middle" class="label"><tspan x="1023.0" dy="0">基础配置</tspan></text>
+<path d="M1023.0 234.0 L1023.0 306.0" class="line"/>
+<path d="M1023.0 306.0 L1023.0 330.0" class="line"/>
+<rect x="953.0" y="330.0" width="140.0" height="36.0" class="box"/>
+<text x="1023.0" y="352.0" text-anchor="middle" class="small"><tspan x="1023.0" dy="0">食堂分类维护</tspan></text>
+<path d="M1023.0 306.0 L1023.0 404.0" class="line"/>
+<rect x="953.0" y="404.0" width="140.0" height="36.0" class="box"/>
+<text x="1023.0" y="426.0" text-anchor="middle" class="small"><tspan x="1023.0" dy="0">菜系分类维护</tspan></text>
+<path d="M1023.0 306.0 L1023.0 478.0" class="line"/>
+<rect x="953.0" y="478.0" width="140.0" height="36.0" class="box"/>
+<text x="1023.0" y="500.0" text-anchor="middle" class="small"><tspan x="1023.0" dy="0">口味分类维护</tspan></text>
+<path d="M1225.0 150.0 L1225.0 190.0" class="line"/>
+<rect x="1140.0" y="190.0" width="170.0" height="44.0" class="box"/>
+<text x="1225.0" y="216.0" text-anchor="middle" class="label"><tspan x="1225.0" dy="0">公告管理</tspan></text>
+<path d="M1225.0 234.0 L1225.0 306.0" class="line"/>
+<path d="M1225.0 306.0 L1225.0 330.0" class="line"/>
+<rect x="1155.0" y="330.0" width="140.0" height="36.0" class="box"/>
+<text x="1225.0" y="352.0" text-anchor="middle" class="small"><tspan x="1225.0" dy="0">普通公告发布</tspan></text>
+<path d="M1225.0 306.0 L1225.0 404.0" class="line"/>
+<rect x="1155.0" y="404.0" width="140.0" height="36.0" class="box"/>
+<text x="1225.0" y="426.0" text-anchor="middle" class="small"><tspan x="1225.0" dy="0">轮播图配置</tspan></text>
+<path d="M1225.0 306.0 L1225.0 478.0" class="line"/>
+<rect x="1155.0" y="478.0" width="140.0" height="36.0" class="box"/>
+<text x="1225.0" y="500.0" text-anchor="middle" class="small"><tspan x="1225.0" dy="0">排序控制</tspan></text>
+</svg>

@@ -1,0 +1,7 @@
+[     293ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5173/login:0
+[   37741ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/demo/food-fruit.svg:0
+[   37741ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/demo/food-rice.svg:0
+[   37741ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/demo/food-hotpot.svg:0
+[   37742ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/demo/banner-new.svg:0
+[   37742ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/demo/banner-festival.svg:0
+[  449674ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:864

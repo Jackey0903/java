@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#f97316"/>
+  <circle cx="480" cy="300" r="170" fill="#fff7ed"/>
+  <circle cx="430" cy="250" r="36" fill="#ef4444"/>
+  <circle cx="520" cy="258" r="42" fill="#f59e0b"/>
+  <circle cx="580" cy="332" r="32" fill="#22c55e"/>
+  <circle cx="386" cy="330" r="28" fill="#fde047"/>
+  <circle cx="494" cy="348" r="26" fill="#84cc16"/>
+  <text x="80" y="96" fill="#fff7ed" font-size="42" font-family="Arial, Helvetica, sans-serif" font-weight="700">HOTPOT REVIEW</text>
+</svg>

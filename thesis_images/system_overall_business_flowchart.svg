@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="980" viewBox="0 0 1360 980">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1360" height="980" fill="#fff"/>
+<text x="680.0" y="38" text-anchor="middle" class="title">系统总体业务流程图</text>
+<rect x="570.0" y="70.0" width="220.0" height="44.0" class="box"/>
+<text x="680.0" y="96.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">开始</tspan></text>
+<rect x="520.0" y="140.0" width="320.0" height="50.0" class="box"/>
+<text x="680.0" y="169.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">用户注册 / 登录系统</tspan></text>
+<rect x="500.0" y="220.0" width="360.0" height="50.0" class="box"/>
+<text x="680.0" y="249.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">首页浏览与多条件检索，查看帖子详情</tspan></text>
+<polygon points="680.0,310.0 815.0,355.0 680.0,400.0 545.0,355.0" class="diamond"/>
+<text x="680.0" y="351.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">是否发起</tspan><tspan x="680.0" dy="16">内容互动</tspan></text>
+<rect x="140.0" y="330.0" width="280.0" height="50.0" class="box"/>
+<text x="280.0" y="359.0" text-anchor="middle" class="label"><tspan x="280.0" dy="0">执行点赞、收藏、评论并更新互动数据</tspan></text>
+<polygon points="680.0,430.0 815.0,475.0 680.0,520.0 545.0,475.0" class="diamond"/>
+<text x="680.0" y="471.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">是否发布</tspan><tspan x="680.0" dy="16">新帖子</tspan></text>
+<rect x="140.0" y="450.0" width="280.0" height="50.0" class="box"/>
+<text x="280.0" y="479.0" text-anchor="middle" class="label"><tspan x="280.0" dy="0">继续浏览帖子与历史内容</tspan></text>
+<rect x="500.0" y="560.0" width="360.0" height="50.0" class="box"/>
+<text x="680.0" y="589.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">提交发帖请求并进入审核队列</tspan></text>
+<rect x="500.0" y="650.0" width="360.0" height="50.0" class="box"/>
+<text x="680.0" y="679.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">管理员登录后台执行用户、帖子、评论管理</tspan></text>
+<polygon points="680.0,740.0 815.0,785.0 680.0,830.0 545.0,785.0" class="diamond"/>
+<text x="680.0" y="781.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">审核是否</tspan><tspan x="680.0" dy="16">通过</tspan></text>
+<rect x="140.0" y="760.0" width="280.0" height="50.0" class="box"/>
+<text x="280.0" y="789.0" text-anchor="middle" class="label"><tspan x="280.0" dy="0">驳回或下架并反馈原因</tspan></text>
+<rect x="940.0" y="760.0" width="280.0" height="50.0" class="box"/>
+<text x="1080.0" y="789.0" text-anchor="middle" class="label"><tspan x="1080.0" dy="0">帖子公开展示并进入后续互动循环</tspan></text>
+<rect x="570.0" y="900.0" width="220.0" height="44.0" class="box"/>
+<text x="680.0" y="926.0" text-anchor="middle" class="label"><tspan x="680.0" dy="0">结束</tspan></text>
+<path d="M680.0 114.0 L680.0 140.0" class="arrow"/>
+<path d="M680.0 190.0 L680.0 220.0" class="arrow"/>
+<path d="M680.0 270.0 L680.0 310.0" class="arrow"/>
+<path d="M680.0 520.0 L680.0 560.0" class="arrow"/>
+<path d="M680.0 610.0 L680.0 650.0" class="arrow"/>
+<path d="M680.0 700.0 L680.0 740.0" class="arrow"/>
+<path d="M680.0 830.0 L680.0 900.0" class="arrow"/>
+<path d="M545.0 355.0 L420.0 355.0 L420.0 330.0" class="arrow"/>
+<text x="500.0" y="348.0" text-anchor="middle" class="small"><tspan x="500.0" dy="0">是</tspan></text>
+<path d="M420.0 380.0 L420.0 430.0 L545.0 430.0" class="arrow"/>
+<path d="M815.0 355.0 L960.0 355.0 L960.0 430.0 L815.0 430.0" class="arrow"/>
+<text x="855.0" y="348.0" text-anchor="middle" class="small"><tspan x="855.0" dy="0">否</tspan></text>
+<path d="M545.0 475.0 L420.0 475.0 L420.0 450.0" class="arrow"/>
+<text x="500.0" y="468.0" text-anchor="middle" class="small"><tspan x="500.0" dy="0">否</tspan></text>
+<path d="M420.0 500.0 L420.0 675.0 L500.0 675.0" class="arrow"/>
+<path d="M815.0 475.0 L815.0 560.0" class="arrow"/>
+<text x="840.0" y="468.0" text-anchor="middle" class="small"><tspan x="840.0" dy="0">是</tspan></text>
+<path d="M545.0 785.0 L420.0 785.0 L420.0 760.0" class="arrow"/>
+<text x="500.0" y="778.0" text-anchor="middle" class="small"><tspan x="500.0" dy="0">否</tspan></text>
+<path d="M420.0 810.0 L420.0 930.0 L570.0 930.0" class="arrow"/>
+<path d="M815.0 785.0 L940.0 785.0" class="arrow"/>
+<text x="860.0" y="778.0" text-anchor="middle" class="small"><tspan x="860.0" dy="0">是</tspan></text>
+<path d="M1080.0 810.0 L1080.0 930.0 L790.0 930.0" class="arrow"/>
+</svg>

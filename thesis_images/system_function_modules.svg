@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <style>
+    .box { fill:#fff; stroke:#666; stroke-width:1.2; }
+    .line { stroke:#666; stroke-width:1.2; fill:none; }
+    .title { font-family:'Songti SC','STSong','SimSun',serif; font-size:18px; font-weight:700; fill:#333; }
+    .label { font-family:'Songti SC','STSong','SimSun',serif; font-size:15px; fill:#333; }
+    .text { font-family:'Songti SC','STSong','SimSun',serif; font-size:13px; fill:#333; }
+  </style>
+
+  <rect width="1180" height="760" fill="#fff"/>
+  <text x="590" y="40" text-anchor="middle" class="title">系统功能模块图</text>
+
+  <rect x="500" y="58" width="180" height="40" class="box"/>
+  <text x="590" y="84" text-anchor="middle" class="label">校园美食交流系统</text>
+
+  <path d="M590 98 L590 140 M320 140 L860 140 M320 140 L320 170 M860 140 L860 170" class="line"/>
+
+  <rect x="220" y="170" width="200" height="42" class="box"/>
+  <text x="320" y="197" text-anchor="middle" class="label">前台用户端</text>
+
+  <rect x="760" y="170" width="200" height="42" class="box"/>
+  <text x="860" y="197" text-anchor="middle" class="label">后台管理员端</text>
+
+  <path d="M320 212 L320 258 M78 258 L562 258" class="line"/>
+  <path d="M860 212 L860 258 M650 258 L1070 258" class="line"/>
+
+  <path d="M78 258 L78 280 M175 258 L175 280 M272 258 L272 280 M369 258 L369 280 M466 258 L466 280 M563 258 L563 280" class="line"/>
+  <path d="M650 258 L650 280 M755 258 L755 280 M860 258 L860 280 M965 258 L965 280 M1070 258 L1070 280" class="line"/>
+
+  <rect x="35" y="280" width="85" height="90" class="box"/>
+  <text x="77.5" y="318" text-anchor="middle" class="text">
+    <tspan x="77.5" dy="0">用户认证</tspan>
+  </text>
+
+  <rect x="132" y="280" width="85" height="90" class="box"/>
+  <text x="174.5" y="318" text-anchor="middle" class="text">
+    <tspan x="174.5" dy="0">信息展示</tspan>
+  </text>
+
+  <rect x="229" y="280" width="85" height="90" class="box"/>
+  <text x="271.5" y="318" text-anchor="middle" class="text">
+    <tspan x="271.5" dy="0">检索筛选</tspan>
+  </text>
+
+  <rect x="326" y="280" width="85" height="90" class="box"/>
+  <text x="368.5" y="318" text-anchor="middle" class="text">
+    <tspan x="368.5" dy="0">图文发布</tspan>
+  </text>
+
+  <rect x="423" y="280" width="85" height="90" class="box"/>
+  <text x="465.5" y="318" text-anchor="middle" class="text">
+    <tspan x="465.5" dy="0">社交互动</tspan>
+  </text>
+
+  <rect x="520" y="280" width="85" height="90" class="box"/>
+  <text x="562.5" y="318" text-anchor="middle" class="text">
+    <tspan x="562.5" dy="0">个人中心</tspan>
+  </text>
+
+  <rect x="608" y="280" width="85" height="90" class="box"/>
+  <text x="650.5" y="318" text-anchor="middle" class="text">
+    <tspan x="650.5" dy="0">统计大盘</tspan>
+  </text>
+
+  <rect x="713" y="280" width="85" height="90" class="box"/>
+  <text x="755.5" y="318" text-anchor="middle" class="text">
+    <tspan x="755.5" dy="0">用户管理</tspan>
+  </text>
+
+  <rect x="818" y="280" width="85" height="90" class="box"/>
+  <text x="860.5" y="318" text-anchor="middle" class="text">
+    <tspan x="860.5" dy="0">帖子审核</tspan>
+  </text>
+
+  <rect x="923" y="280" width="85" height="90" class="box"/>
+  <text x="965.5" y="318" text-anchor="middle" class="text">
+    <tspan x="965.5" dy="0">评论管理</tspan>
+  </text>
+
+  <rect x="1028" y="280" width="85" height="90" class="box"/>
+  <text x="1070.5" y="318" text-anchor="middle" class="text">
+    <tspan x="1070.5" dy="0">系统配置</tspan>
+  </text>
+
+  <path d="M1070 370 L1070 408 M1024 408 L1118 408 M1024 408 L1024 436 M1118 408 L1118 436" class="line"/>
+
+  <rect x="978" y="436" width="92" height="72" class="box"/>
+  <text x="1024" y="474" text-anchor="middle" class="text">
+    <tspan x="1024" dy="0">分类配置</tspan>
+  </text>
+
+  <rect x="1072" y="436" width="92" height="72" class="box"/>
+  <text x="1118" y="474" text-anchor="middle" class="text">
+    <tspan x="1118" dy="0">公告管理</tspan>
+  </text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620">
+  <style>
+    .oval { fill: #fff; stroke: #666; stroke-width: 1.2; }
+    .line { stroke: #666; stroke-width: 1.2; fill: none; }
+    .title { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 18px; font-weight: 700; fill: #333; }
+    .text { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 14px; fill: #333; }
+    .label { font-family: 'Songti SC','STSong','SimSun',serif; font-size: 15px; fill: #333; }
+  </style>
+  <rect width="920" height="620" fill="#fff"/>
+  <text x="460" y="42" text-anchor="middle" class="title">管理员用例图</text>
+  <circle cx="185" cy="270" r="16" class="line"/>
+  <path d="M185 286 L185 335 M158 305 L212 305 M185 335 L165 372 M185 335 L205 372" class="line"/>
+  <text x="185" y="405" text-anchor="middle" class="label">管理员</text>
+  <ellipse cx="540" cy="120" rx="92" ry="24" class="oval"/>
+  <ellipse cx="540" cy="172" rx="92" ry="24" class="oval"/>
+  <ellipse cx="540" cy="224" rx="92" ry="24" class="oval"/>
+  <ellipse cx="540" cy="276" rx="92" ry="24" class="oval"/>
+  <ellipse cx="540" cy="328" rx="92" ry="24" class="oval"/>
+  <ellipse cx="540" cy="380" rx="92" ry="24" class="oval"/>
+  <ellipse cx="540" cy="432" rx="92" ry="24" class="oval"/>
+  <text x="540" y="125" text-anchor="middle" class="text">管理员登录</text>
+  <text x="540" y="177" text-anchor="middle" class="text">统计大盘</text>
+  <text x="540" y="229" text-anchor="middle" class="text">用户管理</text>
+  <text x="540" y="281" text-anchor="middle" class="text">帖子审核</text>
+  <text x="540" y="333" text-anchor="middle" class="text">评论管理</text>
+  <text x="540" y="385" text-anchor="middle" class="text">分类配置</text>
+  <text x="540" y="437" text-anchor="middle" class="text">公告管理</text>
+  <path d="M202 250 L450 120 M202 260 L450 172 M202 275 L450 224 M202 290 L450 276 M202 305 L450 328 M202 320 L450 380 M202 335 L450 432" class="line"/>
+</svg>

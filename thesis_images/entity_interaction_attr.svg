@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600.0" y="38" text-anchor="middle" class="title">用户互动实体属性图</text>
+<path d="M600.0 450.0 L600.0 200.6" class="line"/>
+<ellipse cx="600.0" cy="200.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="600.0" y="196.6" text-anchor="middle" class="key"><tspan x="600.0" dy="0">id(PK)</tspan><tspan x="600.0" dy="16">互动主键</tspan></text>
+<path d="M600.0 450.0 L988.0 372.9" class="line"/>
+<ellipse cx="988.0" cy="372.9" rx="108.0" ry="40.0" class="oval"/>
+<text x="988.0" y="368.9" text-anchor="middle" class="small"><tspan x="988.0" dy="0">user_id(FK)</tspan><tspan x="988.0" dy="16">互动用户</tspan></text>
+<path d="M600.0 450.0 L839.8 651.8" class="line"/>
+<ellipse cx="839.8" cy="651.8" rx="108.0" ry="40.0" class="oval"/>
+<text x="839.8" y="647.8" text-anchor="middle" class="small"><tspan x="839.8" dy="0">target_id(FK)</tspan><tspan x="839.8" dy="16">目标帖子</tspan></text>
+<path d="M600.0 450.0 L360.2 651.8" class="line"/>
+<ellipse cx="360.2" cy="651.8" rx="108.0" ry="40.0" class="oval"/>
+<text x="360.2" y="647.8" text-anchor="middle" class="small"><tspan x="360.2" dy="0">type</tspan><tspan x="360.2" dy="16">点赞/收藏</tspan></text>
+<path d="M600.0 450.0 L212.0 372.9" class="line"/>
+<ellipse cx="212.0" cy="372.9" rx="108.0" ry="40.0" class="oval"/>
+<text x="212.0" y="368.9" text-anchor="middle" class="small"><tspan x="212.0" dy="0">create_time</tspan><tspan x="212.0" dy="16">互动时间</tspan></text>
+<rect x="490.0" y="415.0" width="220.0" height="70.0" class="box"/>
+<text x="600.0" y="446.0" text-anchor="middle" class="label"><tspan x="600.0" dy="0">user_interaction</tspan><tspan x="600.0" dy="16">用户互动</tspan></text>
+</svg>

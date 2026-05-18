@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1020" viewBox="0 0 1480 1020">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#666"/>
+</marker>
+</defs>
+<style>
+.box{fill:#fff;stroke:#666;stroke-width:1.2;}
+.round{fill:#fff;stroke:#666;stroke-width:1.2;rx:10;ry:10;}
+.line{stroke:#666;stroke-width:1.2;fill:none;}
+.arrow{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#arrow);}
+.oval{fill:#fff;stroke:#666;stroke-width:1.2;}
+.diamond{fill:#fff;stroke:#666;stroke-width:1.2;}
+.title{font-family:'Songti SC','STSong','SimSun',serif;font-size:18px;font-weight:700;fill:#333;}
+.label{font-family:'Songti SC','STSong','SimSun',serif;font-size:14px;fill:#333;}
+.small{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;fill:#333;}
+.tiny{font-family:'Songti SC','STSong','SimSun',serif;font-size:11px;fill:#333;}
+.key{font-family:'Songti SC','STSong','SimSun',serif;font-size:12px;font-weight:700;fill:#333;}
+</style>
+<rect width="1480" height="1020" fill="#fff"/>
+<text x="740.0" y="38" text-anchor="middle" class="title">美食帖子实体属性图</text>
+<path d="M740.0 530.0 L740.0 234.2" class="line"/>
+<ellipse cx="740.0" cy="234.2" rx="108.0" ry="40.0" class="oval"/>
+<text x="740.0" y="230.2" text-anchor="middle" class="key"><tspan x="740.0" dy="0">id(PK)</tspan><tspan x="740.0" dy="16">帖子主键</tspan></text>
+<path d="M740.0 530.0 L912.1 252.0" class="line"/>
+<ellipse cx="912.1" cy="252.0" rx="108.0" ry="40.0" class="oval"/>
+<text x="912.1" y="248.0" text-anchor="middle" class="small"><tspan x="912.1" dy="0">user_id(FK)</tspan><tspan x="912.1" dy="16">发布者编号</tspan></text>
+<path d="M740.0 530.0 L1063.5 303.4" class="line"/>
+<ellipse cx="1063.5" cy="303.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="1063.5" y="299.4" text-anchor="middle" class="small"><tspan x="1063.5" dy="0">title</tspan><tspan x="1063.5" dy="16">帖子标题</tspan></text>
+<path d="M740.0 530.0 L1175.8 382.1" class="line"/>
+<ellipse cx="1175.8" cy="382.1" rx="108.0" ry="40.0" class="oval"/>
+<text x="1175.8" y="378.1" text-anchor="middle" class="small"><tspan x="1175.8" dy="0">content</tspan><tspan x="1175.8" dy="16">正文内容</tspan></text>
+<path d="M740.0 530.0 L1235.6 478.6" class="line"/>
+<ellipse cx="1235.6" cy="478.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="1235.6" y="474.6" text-anchor="middle" class="small"><tspan x="1235.6" dy="0">images</tspan><tspan x="1235.6" dy="16">图片地址集</tspan></text>
+<path d="M740.0 530.0 L1235.6 581.4" class="line"/>
+<ellipse cx="1235.6" cy="581.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="1235.6" y="577.4" text-anchor="middle" class="small"><tspan x="1235.6" dy="0">price</tspan><tspan x="1235.6" dy="16">价格信息</tspan></text>
+<path d="M740.0 530.0 L1175.8 677.9" class="line"/>
+<ellipse cx="1175.8" cy="677.9" rx="108.0" ry="40.0" class="oval"/>
+<text x="1175.8" y="673.9" text-anchor="middle" class="small"><tspan x="1175.8" dy="0">score</tspan><tspan x="1175.8" dy="16">评分值</tspan></text>
+<path d="M740.0 530.0 L1063.5 756.6" class="line"/>
+<ellipse cx="1063.5" cy="756.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="1063.5" y="752.6" text-anchor="middle" class="small"><tspan x="1063.5" dy="0">canteen_id(FK)</tspan><tspan x="1063.5" dy="16">食堂分类</tspan></text>
+<path d="M740.0 530.0 L912.1 808.0" class="line"/>
+<ellipse cx="912.1" cy="808.0" rx="108.0" ry="40.0" class="oval"/>
+<text x="912.1" y="804.0" text-anchor="middle" class="small"><tspan x="912.1" dy="0">dish_id(FK)</tspan><tspan x="912.1" dy="16">菜系分类</tspan></text>
+<path d="M740.0 530.0 L740.0 825.8" class="line"/>
+<ellipse cx="740.0" cy="825.8" rx="108.0" ry="40.0" class="oval"/>
+<text x="740.0" y="821.8" text-anchor="middle" class="small"><tspan x="740.0" dy="0">flavor_id(FK)</tspan><tspan x="740.0" dy="16">口味分类</tspan></text>
+<path d="M740.0 530.0 L567.9 808.0" class="line"/>
+<ellipse cx="567.9" cy="808.0" rx="108.0" ry="40.0" class="oval"/>
+<text x="567.9" y="804.0" text-anchor="middle" class="small"><tspan x="567.9" dy="0">location</tspan><tspan x="567.9" dy="16">具体地点</tspan></text>
+<path d="M740.0 530.0 L416.5 756.6" class="line"/>
+<ellipse cx="416.5" cy="756.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="416.5" y="752.6" text-anchor="middle" class="small"><tspan x="416.5" dy="0">status</tspan><tspan x="416.5" dy="16">审核状态</tspan></text>
+<path d="M740.0 530.0 L304.2 677.9" class="line"/>
+<ellipse cx="304.2" cy="677.9" rx="108.0" ry="40.0" class="oval"/>
+<text x="304.2" y="673.9" text-anchor="middle" class="small"><tspan x="304.2" dy="0">view_count</tspan><tspan x="304.2" dy="16">浏览次数</tspan></text>
+<path d="M740.0 530.0 L244.4 581.4" class="line"/>
+<ellipse cx="244.4" cy="581.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="244.4" y="577.4" text-anchor="middle" class="small"><tspan x="244.4" dy="0">like_count</tspan><tspan x="244.4" dy="16">点赞数量</tspan></text>
+<path d="M740.0 530.0 L244.4 478.6" class="line"/>
+<ellipse cx="244.4" cy="478.6" rx="108.0" ry="40.0" class="oval"/>
+<text x="244.4" y="474.6" text-anchor="middle" class="small"><tspan x="244.4" dy="0">comment_count</tspan><tspan x="244.4" dy="16">评论数量</tspan></text>
+<path d="M740.0 530.0 L304.2 382.1" class="line"/>
+<ellipse cx="304.2" cy="382.1" rx="108.0" ry="40.0" class="oval"/>
+<text x="304.2" y="378.1" text-anchor="middle" class="small"><tspan x="304.2" dy="0">collect_count</tspan><tspan x="304.2" dy="16">收藏数量</tspan></text>
+<path d="M740.0 530.0 L416.5 303.4" class="line"/>
+<ellipse cx="416.5" cy="303.4" rx="108.0" ry="40.0" class="oval"/>
+<text x="416.5" y="299.4" text-anchor="middle" class="small"><tspan x="416.5" dy="0">create_time</tspan><tspan x="416.5" dy="16">发布时间</tspan></text>
+<path d="M740.0 530.0 L567.9 252.0" class="line"/>
+<ellipse cx="567.9" cy="252.0" rx="108.0" ry="40.0" class="oval"/>
+<text x="567.9" y="248.0" text-anchor="middle" class="small"><tspan x="567.9" dy="0">update_time</tspan><tspan x="567.9" dy="16">更新时间</tspan></text>
+<rect x="630.0" y="495.0" width="220.0" height="70.0" class="box"/>
+<text x="740.0" y="526.0" text-anchor="middle" class="label"><tspan x="740.0" dy="0">food_post</tspan><tspan x="740.0" dy="16">美食帖子</tspan></text>
+</svg>
