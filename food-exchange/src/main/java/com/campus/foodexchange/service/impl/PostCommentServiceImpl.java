@@ -76,4 +76,14 @@ public class PostCommentServiceImpl extends ServiceImpl<PostCommentMapper, PostC
         }
         return true;
     }
+
+    @Override
+    @Transactional(rollbackFor = Exception.class)
+    public boolean deleteMyComment(Long id, Long userId) {
+        PostComment comment = this.getById(id);
+        if (comment == null || !comment.getUserId().equals(userId)) {
+            return false;
+        }
+        return deleteCommentByAdmin(id);
+    }
 }

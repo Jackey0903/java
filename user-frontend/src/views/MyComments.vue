@@ -16,7 +16,10 @@
           <p class="comment-content">{{ comment.content }}</p>
           <div class="comment-footer">
             <span class="time">{{ formatDate(comment.createTime) }}</span>
-            <span class="action">查看原文 ></span>
+            <div class="actions">
+              <span class="action">查看原文 ></span>
+              <van-button size="mini" type="danger" plain @click.stop="deleteComment(comment.id)">删除</van-button>
+            </div>
           </div>
         </div>
       </van-list>
@@ -27,7 +30,7 @@
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { showToast } from 'vant'
+import { showConfirmDialog, showToast } from 'vant'
 import request from '../utils/request'
 
 const router = useRouter()
@@ -74,6 +77,20 @@ const onRefresh = () => {
 const goToDetail = (postId) => {
   router.push(`/post/${postId}`)
 }
+
+const deleteComment = async (id) => {
+  try {
+    await showConfirmDialog({
+      title: '删除评论',
+      message: '确认删除这条评论吗？'
+    })
+    const res = await request.delete(`/interaction/comment/${id}`)
+    if (res.code === 200) {
+      showToast('删除成功')
+      list.value = list.value.filter(item => item.id !== id)
+    }
+  } catch (e) {}
+}
 </script>
 
 <style scoped>
@@ -97,10 +114,17 @@ const goToDetail = (postId) => {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
 }
 .time {
   color: #999;
   font-size: 12px;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
 }
 .action {
   color: #1989fa;

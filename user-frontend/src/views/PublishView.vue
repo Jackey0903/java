@@ -24,9 +24,45 @@
         
         <van-field name="uploader" label="图片上传">
           <template #input>
-            <van-uploader v-model="fileList" multiple :max-count="3" />
+            <van-uploader
+              v-model="fileList"
+              multiple
+              :max-count="3"
+              accept="image/*"
+              :after-read="uploadImages"
+            />
           </template>
         </van-field>
+
+        <van-field
+          v-model="canteenText"
+          is-link
+          readonly
+          name="canteenId"
+          label="所属食堂"
+          placeholder="请选择食堂"
+          :rules="[{ required: true, message: '请选择食堂' }]"
+          @click="showCanteenPicker = true"
+        />
+        <van-field
+          v-model="dishText"
+          is-link
+          readonly
+          name="dishId"
+          label="菜系分类"
+          placeholder="请选择菜系"
+          :rules="[{ required: true, message: '请选择菜系' }]"
+          @click="showDishPicker = true"
+        />
+        <van-field
+          v-model="flavorText"
+          is-link
+          readonly
+          name="flavorId"
+          label="口味标签"
+          placeholder="请选择口味"
+          @click="showFlavorPicker = true"
+        />
 
         <van-field
           v-model="form.price"
@@ -56,11 +92,33 @@
         </van-button>
       </div>
     </van-form>
+
+    <van-popup v-model:show="showCanteenPicker" position="bottom">
+      <van-picker
+        :columns="canteenOptions"
+        @confirm="onCanteenConfirm"
+        @cancel="showCanteenPicker = false"
+      />
+    </van-popup>
+    <van-popup v-model:show="showDishPicker" position="bottom">
+      <van-picker
+        :columns="dishOptions"
+        @confirm="onDishConfirm"
+        @cancel="showDishPicker = false"
+      />
+    </van-popup>
+    <van-popup v-model:show="showFlavorPicker" position="bottom">
+      <van-picker
+        :columns="flavorOptions"
+        @confirm="onFlavorConfirm"
+        @cancel="showFlavorPicker = false"
+      />
+    </van-popup>
   </div>
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { computed, ref, onMounted } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { showToast } from 'vant'
 import request from '../utils/request'
@@ -71,12 +129,54 @@ const fileList = ref([])
 const form = ref({
     title: '',
     content: '',
+    images: [],
+    canteenId: null,
+    dishId: null,
+    flavorId: null,
     price: null,
     score: 5,
     location: '',
 })
 
 const isEdit = ref(false)
+const canteenOptions = ref([])
+const dishOptions = ref([])
+const flavorOptions = ref([])
+const showCanteenPicker = ref(false)
+const showDishPicker = ref(false)
+const showFlavorPicker = ref(false)
+
+const findOptionText = (options, value) => options.find(item => item.value === value)?.text || ''
+const canteenText = computed(() => findOptionText(canteenOptions.value, form.value.canteenId))
+const dishText = computed(() => findOptionText(dishOptions.value, form.value.dishId))
+const flavorText = computed(() => findOptionText(flavorOptions.value, form.value.flavorId))
+
+const loadCategories = async () => {
+  try {
+    const res = await request.get('/category/list')
+    if (res.code === 200) {
+      const allCats = res.data || []
+      canteenOptions.value = allCats.filter(cat => cat.type === 0).map(cat => ({ text: cat.name, value: cat.id }))
+      dishOptions.value = allCats.filter(cat => cat.type === 1).map(cat => ({ text: cat.name, value: cat.id }))
+      flavorOptions.value = allCats.filter(cat => cat.type === 2).map(cat => ({ text: cat.name, value: cat.id }))
+    }
+  } catch (e) {}
+}
+
+const onCanteenConfirm = ({ selectedOptions }) => {
+  form.value.canteenId = selectedOptions[0].value
+  showCanteenPicker.value = false
+}
+
+const onDishConfirm = ({ selectedOptions }) => {
+  form.value.dishId = selectedOptions[0].value
+  showDishPicker.value = false
+}
+
+const onFlavorConfirm = ({ selectedOptions }) => {
+  form.value.flavorId = selectedOptions[0].value
+  showFlavorPicker.value = false
+}
 
 const loadPostData = async (id) => {
   try {
@@ -87,24 +187,54 @@ const loadPostData = async (id) => {
         id: data.id,
         title: data.title || '',
         content: data.content || '',
+        images: data.images ? data.images.split(',').filter(Boolean) : [],
+        canteenId: data.canteenId || null,
+        dishId: data.dishId || null,
+        flavorId: data.flavorId || null,
         price: data.price,
         score: data.score || 5,
-        location: data.location || '',
-        images: data.images ? data.images.split(',') : []
+        location: data.location || ''
       }
       if (form.value.images.length > 0) {
-        fileList.value = form.value.images.map(url => ({ url }))
+        fileList.value = form.value.images.map(url => ({ url, status: 'done' }))
       }
     }
   } catch (e) {}
 }
 
-const onSubmit = async () => {
-    // 简单模拟图片上传逻辑，真实项目应该先上传 fileList 中的文件并获取 URL
-    if (fileList.value.length > 0) {
-        // 这里只是为了演示走通流程，默认使用假图片或者占位图
-        form.value.images = ['https://fastly.jsdelivr.net/npm/@vant/assets/cat.jpeg'];
+const uploadImages = async (items) => {
+    const pendingItems = Array.isArray(items) ? items : [items]
+    for (const item of pendingItems) {
+        if (!item.file) continue
+        item.status = 'uploading'
+        item.message = '上传中...'
+        const formData = new FormData()
+        formData.append('file', item.file)
+        try {
+            const res = await request.post('/post/upload-image', formData, {
+                headers: { 'Content-Type': 'multipart/form-data' }
+            })
+            item.url = res.data.url
+            item.status = 'done'
+            item.message = ''
+        } catch (e) {
+            item.status = 'failed'
+            item.message = '上传失败'
+        }
     }
+}
+
+const onSubmit = async () => {
+    if (fileList.value.some(item => item.status === 'uploading')) {
+        showToast('图片还在上传，请稍后')
+        return
+    }
+    if (fileList.value.some(item => item.status === 'failed')) {
+        showToast('有图片上传失败，请删除后重试')
+        return
+    }
+
+    form.value.images = fileList.value.map(item => item.url).filter(Boolean)
 
     try {
         let res
@@ -124,6 +254,7 @@ const onSubmit = async () => {
 }
 
 onMounted(() => {
+  loadCategories()
   if (route.query.id) {
     isEdit.value = true
     loadPostData(route.query.id)

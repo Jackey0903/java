@@ -82,7 +82,7 @@ CREATE TABLE `food_post` (
     `user_id` bigint(20) NOT NULL COMMENT '发布者ID',
     `title` varchar(100) NOT NULL COMMENT '标题/菜品名称',
     `content` text NOT NULL COMMENT '评价/描述内容',
-    `images` varchar(1000) DEFAULT NULL COMMENT '图片URL列表(逗号分隔或JSON)',
+    `images` text DEFAULT NULL COMMENT '图片URL列表(逗号分隔)',
     `price` decimal(10, 2) DEFAULT NULL COMMENT '价格',
     `score` decimal(2, 1) DEFAULT '5.0' COMMENT '评分(1.0-5.0)',
     `canteen_id` bigint(20) DEFAULT NULL COMMENT '食堂分类ID',

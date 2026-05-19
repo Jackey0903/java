@@ -71,6 +71,7 @@ docker compose up -d --build
 - 初始化 MySQL 数据库
 - 导入管理员账号、前台用户账号
 - 导入公告、轮播图、帖子、评论等演示数据
+- 创建帖子图片上传目录，用于保存用户发布的不同图片
 
 首次构建通常需要几分钟，具体取决于客户电脑性能和网络速度。
 
@@ -196,6 +197,8 @@ Windows 客户也可以直接双击：
 - [schema.sql](/Users/jack/work/外包/基于JavaWeb的校园美食交流管理系统的设计与实现/schema.sql)
 
 MySQL 容器第一次启动时会自动执行 `schema.sql`。如果数据库卷已经存在，MySQL 不会重复初始化。需要重置时请执行 `docker compose down -v` 或双击 `reset-docker-data.bat`。
+
+系统运行过程中上传的帖子图片会保存到 Docker 数据卷 `upload-data`，不会和前端固定演示图片混在一起。
 
 `schema.sql` 当前包含：
 

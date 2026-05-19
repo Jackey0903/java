@@ -25,4 +25,9 @@ public interface PostCommentService extends IService<PostComment> {
      * 后台删除评论，并同步帖子评论数量
      */
     boolean deleteCommentByAdmin(Long id);
+
+    /**
+     * 用户删除自己发布的评论，并同步帖子评论数量
+     */
+    boolean deleteMyComment(Long id, Long userId);
 }

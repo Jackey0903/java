@@ -39,6 +39,7 @@ public class SecurityConfig {
             .exceptionHandling(exceptions -> exceptions.authenticationEntryPoint(authenticationEntryPoint))
             .authorizeHttpRequests(authz -> authz
                 .requestMatchers("/api/auth/login", "/api/auth/register", "/api/auth/reset-password").permitAll()
+                .requestMatchers(HttpMethod.GET, "/uploads/**").permitAll()
                 .requestMatchers(HttpMethod.GET, "/api/post/page", "/api/category/list", "/api/notice/list").permitAll()
                 .requestMatchers(HttpMethod.GET, "/api/post/{id:[0-9]+}", "/api/interaction/comments/{postId:[0-9]+}").permitAll()
                 .anyRequest().authenticated()

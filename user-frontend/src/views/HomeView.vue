@@ -1,7 +1,7 @@
 <template>
   <div class="home-container">
     <!-- 头部搜索与定位 -->
-    <van-search v-model="keyword" placeholder="搜食堂、菜系、具体美食..." @search="onSearch" />
+    <van-search v-model="keyword" placeholder="搜食堂、菜系、具体美食..." @search="onSearch" @clear="onSearch" />
     
     <!-- 轮播公告区域 -->
     <van-swipe class="my-swipe" :autoplay="3000" indicator-color="white" v-if="notices.length > 0">
@@ -88,6 +88,9 @@ const loadCategories = async () => {
         const res = await request.get('/category/list')
         if(res.code === 200) {
             const allCats = res.data || []
+            canteenOptions.value = [{ text: '全部食堂', value: 0 }]
+            dishOptions.value = [{ text: '全部菜系', value: 0 }]
+            flavorOptions.value = [{ text: '口味不限', value: 0 }]
             allCats.forEach(cat => {
                 if (cat.type === 0) canteenOptions.value.push({ text: cat.name, value: cat.id })
                 else if (cat.type === 1) dishOptions.value.push({ text: cat.name, value: cat.id })
@@ -112,7 +115,7 @@ const loadPostsData = async () => {
             params: {
                 page: page.value,
                 size: 10,
-                keyword: keyword.value,
+                keyword: keyword.value.trim(),
                 canteenId: filterForm.value.canteenId === 0 ? null : filterForm.value.canteenId,
                 dishId: filterForm.value.dishId === 0 ? null : filterForm.value.dishId,
                 flavorId: filterForm.value.flavorId === 0 ? null : filterForm.value.flavorId,

@@ -32,8 +32,19 @@
           <h3>评论区 ({{ comments.length }})</h3>
           <div v-if="comments.length > 0">
               <div class="comment-item" v-for="c in comments" :key="c.id">
-                  <span class="user">用户 {{ c.userId }}:</span>
-                  <span class="text">{{ c.content }}</span>
+                  <div class="comment-main">
+                    <span class="user">用户 {{ c.userId }}:</span>
+                    <span class="text">{{ c.content }}</span>
+                  </div>
+                  <van-button
+                    v-if="currentUserId === c.userId"
+                    size="mini"
+                    type="danger"
+                    plain
+                    @click="deleteComment(c.id)"
+                  >
+                    删除
+                  </van-button>
               </div>
           </div>
           <div v-else class="empty-comment">暂无评论，快来抢沙发吧~</div>
@@ -77,7 +88,7 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { showToast } from 'vant'
+import { showConfirmDialog, showToast } from 'vant'
 import request from '../utils/request'
 
 const route = useRoute()
@@ -89,6 +100,18 @@ const isLiked = ref(false)
 const isCollected = ref(false)
 const showCommentPopup = ref(false)
 const newComment = ref('')
+
+const currentUserId = computed(() => {
+    const token = localStorage.getItem('token')
+    if (!token) return null
+    try {
+        const base64 = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')
+        const payload = JSON.parse(window.atob(base64))
+        return Number(payload.userId)
+    } catch (e) {
+        return null
+    }
+})
 
 const images = computed(() => {
     if(!post.value || !post.value.images) return ['https://fastly.jsdelivr.net/npm/@vant/assets/cat.jpeg']
@@ -163,6 +186,21 @@ const submitComment = async () => {
     }catch(e){}
 }
 
+const deleteComment = async (commentId) => {
+    try {
+        await showConfirmDialog({
+            title: '删除评论',
+            message: '确认删除这条评论吗？'
+        })
+        const res = await request.delete(`/interaction/comment/${commentId}`)
+        if (res.code === 200) {
+            showToast('删除成功')
+            comments.value = comments.value.filter(item => item.id !== commentId)
+            post.value.commentCount = Math.max(0, (post.value.commentCount || 0) - 1)
+        }
+    } catch (e) {}
+}
+
 onMounted(() => {
     loadPostData()
     loadComments()
@@ -219,6 +257,14 @@ onMounted(() => {
 .comment-item {
     padding: 10px 0;
     border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.comment-main {
+    min-width: 0;
+    flex: 1;
 }
 .comment-item .user {
     font-weight: bold;

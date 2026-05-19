@@ -57,6 +57,12 @@ public class InteractionController {
         return Result.success(postCommentService.getMyComments(userId));
     }
 
+    @DeleteMapping("/comment/{id}")
+    public Result<Void> deleteMyComment(@PathVariable("id") Long id, HttpServletRequest request) {
+        Long userId = getUserId(request);
+        return postCommentService.deleteMyComment(id, userId) ? Result.success() : Result.error("无权删除该评论");
+    }
+
     @GetMapping("/my/collects")
     public Result<List<com.campus.foodexchange.entity.FoodPost>> getMyCollects(HttpServletRequest request) {
         Long userId = getUserId(request);
